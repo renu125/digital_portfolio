@@ -1,4 +1,4 @@
-# RENU.exe — Solo Leveling Portfolio
+# RENU — Solo Leveling Portfolio
 
 A Flask portfolio with a dark Solo Leveling-inspired system interface, supplied temple background image, and Red AI avatar/chat assistant.
 
