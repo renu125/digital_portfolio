@@ -1,1 +1,0 @@
-Add red-avatar-transparent.png here. It should be a PNG with a real transparent alpha background. The assistant avatar displays at 95px desktop / 70px mobile. The CSS theme does not require a background image.\n

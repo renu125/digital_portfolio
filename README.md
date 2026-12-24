@@ -1,21 +1,66 @@
-# RENU — Solo Leveling Portfolio
+# Renuka Devi Rathinavel: Portfolio
 
-A Flask portfolio with a dark Solo Leveling-inspired system interface, supplied temple background image, and Red AI avatar/chat assistant.
+Python Developer | Generative AI Enthusiast
+
+An editorial, black and deep-red one-page portfolio with scroll animations and **RED**, a portfolio assistant.
+
+## Projects featured
+
+- [LogFob AI](https://github.com/renu125/LogFob-AI): logistics and supply chain analytics
+- [EduAssess AI](https://github.com/renu125/eduassess-ai): AI-assisted answer evaluation
+- [MedicTN / SEVILI](https://github.com/renu125/MedicTN): Tamil Nadu health information assistant
+
+## Tech stack
+
+React, TypeScript, Vite, Framer Motion, CSS. Optional backend: Flask, SQLite, Ollama.
 
 ## Run locally
-1. Install Python 3.10 or newer.
-2. Open this folder in VS Code.
-3. Create a virtual environment: `python -m venv .venv`
-4. Activate it, then install packages: `python -m pip install -r requirements.txt`
-5. Copy `.env.example` to `.env` and add your Gemini API key.
-6. Run `python app.py`.
-7. Open `http://127.0.0.1:5000`.
 
-## Included assets
-- `static/temple-background.png` — background image with a dark overlay in the page CSS.
-- `static/red-avatar.png` — Red assistant avatar shown at the bottom-right; click it to open chat.
+Needs Node.js 18 or newer.
 
-## Before publishing
-- Replace the placeholder email and LinkedIn URL in `templates/index.html` with your own details.
-- Keep your real Gemini API key in `.env`; never commit `.env` to GitHub.
-- The AI chat needs a valid Gemini API key and internet access.
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:5173
+
+## RED assistant
+
+RED works in the browser with no setup, using simple keyword matching on the portfolio data.
+
+For local AI answers, install [Ollama](https://ollama.com/download), then run:
+
+```bash
+ollama pull llama3.2
+cd backend
+pip install -r requirements.txt
+python app.py
+```
+
+Keep this running and start the frontend in a second terminal. Set `OLLAMA_MODEL` to use another model.
+
+## Updating content
+
+| What | Where |
+|---|---|
+| Profile, skills, projects, certifications | `src/data.json` |
+| Cover text, education and internship text | `src/App.tsx` |
+| Project screenshots | `public/shots/` |
+| Background images | `public/bg-*.jpg` |
+| Resume | `public/resume.pdf` |
+| Styles | `src/style.css` |
+
+## Deploy on Vercel
+
+- Framework preset: **Vite**
+- Build command: `npm run build`
+- Output directory: `dist`
+
+The Flask backend and Ollama do not run on this static deployment. RED uses its browser answers, and the contact form opens the visitor's email app.
+
+## Contact
+
+- Email: renurathinavel@gmail.com
+- GitHub: [renu125](https://github.com/renu125)
+- LinkedIn: [renukadevirathinavel](https://linkedin.com/in/renukadevirathinavel)

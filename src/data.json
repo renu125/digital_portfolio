@@ -1,0 +1,141 @@
+{
+ "name": "Renuka Devi Rathinavel",
+ "title": "Python Developer | Generative AI Enthusiast",
+ "about": "I am a fresher and Python developer interested in Generative AI and software development. I studied B.Sc Computer Science at Government College for Women, Kumbakonam. My goal is to start as an entry-level developer and build useful AI-powered applications.",
+ "skills": {
+  "Technical": [
+   "Python",
+   "NumPy",
+   "Pandas",
+   "Machine Learning",
+   "NLP",
+   "Generative AI",
+   "LLMs",
+   "RAG",
+   "Deep Learning",
+   "Prompt Engineering",
+   "Embeddings & Semantic Search",
+   "REST API",
+   "SQL",
+   "JavaScript",
+   "TypeScript",
+   "HTML",
+   "CSS",
+   "React"
+  ],
+  "Tools & Platforms": [
+   "LangChain",
+   "Hugging Face",
+   "PyTorch",
+   "TensorFlow",
+   "Google Gemini",
+   "LM Studio",
+   "Docker",
+   "Flask",
+   "Jira",
+   "Git",
+   "GitHub",
+   "CI/CD",
+   "VS Code",
+   "Vercel"
+  ],
+  "Databases": [
+   "PostgreSQL",
+   "MySQL",
+   "SQLite",
+   "Qdrant"
+  ]
+ },
+ "projects": [
+  {
+   "name": "LogFob AI",
+   "intro": "Logistics analytics using a historical DataCo sample and demo supplier data. Not live tracking.",
+   "features": [
+    "AI Assistant (LogFob Intelligence): ask about sales, demand and delivery performance, or upload your own documents",
+    "Dashboard, analytics and CSV export",
+    "Demand forecasting",
+    "Delivery-risk models",
+    "Gemini assistant with Qdrant document search",
+    "Password hashing and optional Google sign-in"
+   ],
+   "tech": [
+    "Python",
+    "Flask",
+    "SQLite",
+    "React",
+    "TypeScript",
+    "scikit-learn",
+    "Google Gemini",
+    "Qdrant"
+   ],
+   "architecture": "React frontend → Flask API → SQLite, with optional Gemini and Qdrant",
+   "github": "https://github.com/renu125/LogFob-AI",
+   "demo": "",
+   "shots": [
+    "log1",
+    "log2"
+   ]
+  },
+  {
+   "name": "EduAssess AI",
+   "intro": "AI-assisted grading of descriptive answers against teacher-defined rubrics.",
+   "features": [
+    "Semantic evaluation with Google Gemini",
+    "Scoring engine that keeps marks within criterion limits",
+    "RAG over course documents to find learning gaps",
+    "Three-tier practice questions",
+    "Teacher approval before reports reach students"
+   ],
+   "tech": [
+    "Python",
+    "Flask",
+    "Google Gemini",
+    "RAG",
+    "Qdrant",
+    "SQLite",
+    "Bootstrap 5",
+    "JavaScript"
+   ],
+   "github": "https://github.com/renu125/eduassess-ai",
+   "demo": "https://ai-education-assistant-two.vercel.app",
+   "shots": [
+    "edu1",
+    "edu2"
+   ]
+  },
+  {
+   "name": "MedicTN / SEVILI",
+   "intro": "Tamil Nadu health information assistant, SEVILI, for hospitals, schemes and helplines.",
+   "features": [
+    "LLM chatbot using RAG and Qdrant",
+    "Google authentication",
+    "Google Maps integration",
+    "Secure API key handling"
+   ],
+   "tech": [
+    "Python",
+    "Generative AI",
+    "RAG",
+    "Qdrant",
+    "Google Maps",
+    "JavaScript"
+   ],
+   "github": "https://github.com/renu125/MedicTN",
+   "demo": "https://medic-tn.vercel.app",
+   "shots": [
+    "med1",
+    "med2"
+   ]
+  }
+ ],
+ "certifications": [
+  "Generative AI – Tech Panda",
+  "Web Development Internship – Vaagai Infotech (May 11 – June 13, 2025)",
+  "Advanced Diploma in Computer Applications (ADCA) – CSC, Grade B (Dec 6, 2024 – June 6, 2025)"
+ ],
+ "contact": {
+  "email": "renurathinavel@gmail.com",
+  "github": "https://github.com/renu125",
+  "linkedin": "https://linkedin.com/in/renukadevirathinavel"
+ }
+}
