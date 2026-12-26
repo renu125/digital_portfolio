@@ -70,7 +70,7 @@
    ],
    "architecture": "React frontend → Flask API → SQLite, with optional Gemini and Qdrant",
    "github": "https://github.com/renu125/LogFob-AI",
-   "demo": "",
+   "demo": "https://logfob.onrender.com/",
    "shots": [
     "log1",
     "log2"
